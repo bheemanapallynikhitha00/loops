@@ -73,34 +73,34 @@ let star="";
     console.log(star);
 }
 for (let i = 1; i <= 5; i++) {
-    let pattern = "";
+    let star = "";
 
     for (let j = 1; j <= 5 - i; j++) {
-        pattern = pattern + "1";
+        star = star + "1";
     }
 
     for (let j = 1; j <= 2 * i - 1; j++) {
-        pattern = pattern + "*";
+        star = star + "*";
     }
 
     for (let j = 1; j <= 5 - i; j++) {
-        pattern = pattern + "1";
+        star = star + "1";
     }
 
-    console.log(pattern);
+    console.log(star);
 }
 for (let i = 1; i <= 5; i++) {
-    let pattern = "";
+    let star = "";
 
     for (let j = 1; j <= 5 - i; j++) {
-        pattern = pattern + " ";
+        star = star+ " ";
     }
 
     for (let j = 1; j <= 2 * i - 1; j++) {
-        pattern = pattern + "*";
+        star = star+ "*";
     }
 
-    console.log(pattern);
+    console.log(star);
 }
 for (let i = 1; i <= 1000; i++) {
     let result = "";
